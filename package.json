@@ -22,6 +22,6 @@
   },
   "homepage": "https://github.com/smarterGerman/him#readme",
   "dependencies": {
-    "puppeteer": "^24.30.0"
+    "puppeteer": "^24.36.1"
   }
 }
