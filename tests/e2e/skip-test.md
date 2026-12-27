@@ -5,8 +5,8 @@ This folder contains a small Puppeteer test to simulate a user pressing the skip
 To run:
 
 1. Install dependencies:
-   npm init -y
-   npm i puppeteer
+   npm install --no-save puppeteer
+   (needed once per checkout; the page itself uses no packages)
 2. Run the test:
    node tests/e2e/skip-test.js
 
